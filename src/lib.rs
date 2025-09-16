@@ -2,6 +2,7 @@
 #![deny(clippy::unnecessary_wraps)]
 #![deny(clippy::print_stderr)]
 #![deny(clippy::print_stdout)]
+#![feature(rustc_private)]
 
 //! Trait and macros to represent Rust errors in JavaScript.
 //!

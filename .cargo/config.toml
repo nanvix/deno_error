@@ -1,0 +1,2 @@
+[patch.crates-io]
+libc = { git = "https://github.com/nanvix/libc", rev = "3bbfdf2b3c0b908affd2c9d4d8d5ad72cdb0e9ee" }
